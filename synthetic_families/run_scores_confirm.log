@@ -1,0 +1,176 @@
+﻿seed 5 task 33 Null               p=200 
+seed 5 task  2 Linear             p=200 op=0.59 memT=1.00 memT_ms=1.00 memN=0.61 knn10=0.97
+seed 5 task 11 Redundant          p=200 op=0.77 memT=0.80 memT_ms=0.98 memN=0.73 knn10=0.99
+seed 5 task 22 XOR                p=200 op=0.64 memT=0.70 memT_ms=0.70 memN=0.73 knn10=0.81
+seed 5 task 34 Null               p=200 
+seed 6 task 33 Null               p=200 
+seed 6 task 11 Redundant          p=200 op=0.50 memT=0.99 memT_ms=1.00 memN=0.42 knn10=1.00
+seed 6 task  2 Linear             p=200 op=0.32 memT=1.00 memT_ms=1.00 memN=0.34 knn10=0.98
+seed 6 task 22 XOR                p=200 op=0.30 memT=0.33 memT_ms=1.00 memN=0.30 knn10=0.96
+seed 6 task 34 Null               p=200 
+seed 7 task 33 Null               p=200 
+seed 7 task  2 Linear             p=200 op=0.65 memT=0.89 memT_ms=0.95 memN=0.62 knn10=0.83
+seed 7 task 11 Redundant          p=200 op=0.39 memT=0.87 memT_ms=0.96 memN=0.45 knn10=0.83
+seed 7 task 22 XOR                p=200 op=0.83 memT=0.01 memT_ms=0.79 memN=0.91 knn10=0.96
+seed 7 task 34 Null               p=200 
+seed 8 task 33 Null               p=200 
+seed 8 task 11 Redundant          p=200 op=0.37 memT=0.98 memT_ms=1.00 memN=0.30 knn10=0.94
+seed 8 task  2 Linear             p=200 op=0.40 memT=0.80 memT_ms=1.00 memN=0.39 knn10=1.00
+seed 8 task 22 XOR                p=200 op=0.52 memT=0.34 memT_ms=0.77 memN=0.49 knn10=0.79
+seed 8 task 34 Null               p=200 
+seed 9 task 33 Null               p=200 
+seed 9 task 11 Redundant          p=200 op=0.81 memT=0.99 memT_ms=1.00 memN=0.62 knn10=0.99
+seed 9 task  2 Linear             p=200 op=0.66 memT=0.53 memT_ms=1.00 memN=0.63 knn10=0.96
+seed 9 task 22 XOR                p=200 op=0.53 memT=0.93 memT_ms=0.97 memN=0.57 knn10=0.91
+seed 5 task  8 Heteroscale        p=100 op=0.52 memT=0.98 memT_ms=0.99 memN=0.59 knn10=0.99
+seed 5 task  4 Three-class        p=100 op=0.56 memT=0.98 memT_ms=0.99 memN=0.57 knn10=1.00
+seed 5 task 13 Block signal       p=100 op=0.55 memT=1.00 memT_ms=1.00 memN=0.48 knn10=1.00
+seed 5 task 25 Many-weak          p=100 op=0.48 memT=0.57 memT_ms=0.83 memN=0.54 knn10=0.73
+seed 9 task 34 Null               p=200 
+seed 6 task 25 Many-weak          p=100 op=0.40 memT=0.76 memT_ms=0.82 memN=0.43 knn10=0.74
+seed 6 task  4 Three-class        p=100 op=0.30 memT=0.74 memT_ms=1.00 memN=0.24 knn10=0.99
+seed 6 task  8 Heteroscale        p=100 op=0.63 memT=0.92 memT_ms=1.00 memN=0.56 knn10=0.91
+seed 6 task 13 Block signal       p=100 op=0.37 memT=1.00 memT_ms=1.00 memN=0.48 knn10=1.00
+seed 7 task 25 Many-weak          p=100 op=0.46 memT=0.72 memT_ms=0.81 memN=0.46 knn10=0.73
+seed 7 task  8 Heteroscale        p=100 op=0.51 memT=0.93 memT_ms=1.00 memN=0.49 knn10=0.83
+seed 7 task  4 Three-class        p=100 op=0.50 memT=0.62 memT_ms=0.98 memN=0.50 knn10=1.00
+seed 7 task 13 Block signal       p=100 op=0.51 memT=1.00 memT_ms=1.00 memN=0.57 knn10=0.99
+seed 8 task 25 Many-weak          p=100 op=0.55 memT=0.72 memT_ms=0.79 memN=0.59 knn10=0.82
+seed 8 task  4 Three-class        p=100 op=0.38 memT=0.92 memT_ms=1.00 memN=0.45 knn10=0.96
+seed 8 task  8 Heteroscale        p=100 op=0.36 memT=0.88 memT_ms=0.99 memN=0.31 knn10=0.98
+seed 8 task 13 Block signal       p=100 op=0.54 memT=1.00 memT_ms=1.00 memN=0.53 knn10=1.00
+seed 9 task 25 Many-weak          p=100 op=0.45 memT=0.72 memT_ms=0.87 memN=0.51 knn10=0.89
+seed 9 task  4 Three-class        p=100 op=0.70 memT=0.88 memT_ms=0.91 memN=0.63 knn10=0.76
+seed 9 task  8 Heteroscale        p=100 op=0.58 memT=0.99 memT_ms=1.00 memN=0.57 knn10=0.96
+seed 9 task 13 Block signal       p=100 op=0.53 memT=1.00 memT_ms=1.00 memN=0.58 knn10=1.00
+seed 5 task 24 Dense multi-factor p= 96 op=0.50 memT=0.97 memT_ms=0.97 memN=0.49 knn10=0.84
+seed 6 task 24 Dense multi-factor p= 96 op=0.68 memT=0.88 memT_ms=0.97 memN=0.65 knn10=0.79
+seed 7 task 24 Dense multi-factor p= 96 op=0.64 memT=0.92 memT_ms=1.00 memN=0.61 knn10=0.91
+seed 5 task 26 Sonar-like         p= 60 op=0.44 memT=0.84 memT_ms=0.89 memN=0.50 knn10=0.87
+seed 8 task 24 Dense multi-factor p= 96 op=0.66 memT=1.00 memT_ms=1.00 memN=0.59 knn10=0.84
+seed 6 task 26 Sonar-like         p= 60 op=0.36 memT=0.55 memT_ms=0.75 memN=0.39 knn10=0.77
+seed 5 task  6 Many-class         p= 60 op=0.54 memT=1.00 memT_ms=1.00 memN=0.60 knn10=1.00
+seed 7 task 26 Sonar-like         p= 60 op=0.51 memT=0.61 memT_ms=0.75 memN=0.51 knn10=0.72
+seed 9 task 24 Dense multi-factor p= 96 op=0.45 memT=0.99 memT_ms=0.99 memN=0.53 knn10=0.83
+seed 8 task 26 Sonar-like         p= 60 op=0.50 memT=0.47 memT_ms=0.84 memN=0.51 knn10=0.82
+seed 6 task  6 Many-class         p= 60 op=0.67 memT=1.00 memT_ms=1.00 memN=0.80 knn10=1.00
+seed 9 task 26 Sonar-like         p= 60 op=0.49 memT=0.67 memT_ms=0.84 memN=0.53 knn10=0.74
+seed 7 task  6 Many-class         p= 60 op=0.45 memT=1.00 memT_ms=1.00 memN=0.50 knn10=1.00
+seed 8 task  6 Many-class         p= 60 op=0.50 memT=1.00 memT_ms=1.00 memN=0.54 knn10=1.00
+seed 5 task  1 Linear             p= 50 op=0.31 memT=1.00 memT_ms=1.00 memN=0.27 knn10=1.00
+seed 9 task  6 Many-class         p= 60 op=0.74 memT=1.00 memT_ms=1.00 memN=0.79 knn10=1.00
+seed 5 task 10 Redundant          p= 50 op=0.77 memT=1.00 memT_ms=1.00 memN=0.80 knn10=1.00
+seed 5 task 17 Complementary      p= 50 op=0.39 memT=1.00 memT_ms=1.00 memN=0.40 knn10=0.97
+seed 5 task 31 Null               p= 50 
+seed 5 task 21 XOR                p= 50 op=0.83 memT=1.00 memT_ms=1.00 memN=0.62 knn10=1.00
+seed 5 task 19 Proxy              p= 50 op=0.10 memT=1.00 memT_ms=1.00 memN=0.16 knn10=0.98
+seed 5 task 28 Parity             p= 50 op=0.69 memT=0.28 memT_ms=0.62 memN=0.65 knn10=0.78
+seed 5 task 32 Null               p= 50 
+seed 6 task 10 Redundant          p= 50 op=0.87 memT=0.62 memT_ms=0.61 memN=0.87 knn10=0.75
+seed 6 task  1 Linear             p= 50 op=0.30 memT=1.00 memT_ms=1.00 memN=0.38 knn10=0.96
+seed 6 task 17 Complementary      p= 50 op=0.34 memT=0.71 memT_ms=1.00 memN=0.54 knn10=0.75
+seed 6 task 31 Null               p= 50 
+seed 6 task 19 Proxy              p= 50 op=0.94 memT=1.00 memT_ms=1.00 memN=0.96 knn10=1.00
+seed 6 task 21 XOR                p= 50 op=0.35 memT=0.99 memT_ms=1.00 memN=0.28 knn10=1.00
+seed 6 task 28 Parity             p= 50 op=0.74 memT=0.72 memT_ms=0.85 memN=0.75 knn10=0.44
+seed 6 task 32 Null               p= 50 
+seed 7 task  1 Linear             p= 50 op=0.92 memT=0.94 memT_ms=0.98 memN=0.92 knn10=0.96
+seed 7 task 10 Redundant          p= 50 op=0.64 memT=1.00 memT_ms=1.00 memN=0.68 knn10=1.00
+seed 7 task 17 Complementary      p= 50 op=0.58 memT=0.98 memT_ms=1.00 memN=0.67 knn10=1.00
+seed 7 task 31 Null               p= 50 
+seed 7 task 19 Proxy              p= 50 op=1.00 memT=1.00 memT_ms=1.00 memN=0.98 knn10=1.00
+seed 7 task 21 XOR                p= 50 op=0.68 memT=1.00 memT_ms=1.00 memN=0.88 knn10=1.00
+seed 7 task 28 Parity             p= 50 op=0.29 memT=0.75 memT_ms=0.66 memN=0.42 knn10=0.67
+seed 7 task 32 Null               p= 50 
+seed 8 task  1 Linear             p= 50 op=0.69 memT=1.00 memT_ms=1.00 memN=0.68 knn10=1.00
+seed 8 task 10 Redundant          p= 50 op=0.49 memT=0.87 memT_ms=1.00 memN=0.45 knn10=1.00
+seed 8 task 17 Complementary      p= 50 op=0.17 memT=1.00 memT_ms=1.00 memN=0.26 knn10=0.99
+seed 8 task 31 Null               p= 50 
+seed 8 task 21 XOR                p= 50 op=0.79 memT=1.00 memT_ms=1.00 memN=0.71 knn10=1.00
+seed 8 task 19 Proxy              p= 50 op=0.04 memT=1.00 memT_ms=1.00 memN=0.20 knn10=1.00
+seed 8 task 28 Parity             p= 50 op=0.51 memT=0.27 memT_ms=0.62 memN=0.48 knn10=0.90
+seed 8 task 32 Null               p= 50 
+seed 9 task  1 Linear             p= 50 op=0.19 memT=1.00 memT_ms=1.00 memN=0.22 knn10=1.00
+seed 9 task 10 Redundant          p= 50 op=0.73 memT=1.00 memT_ms=1.00 memN=0.78 knn10=1.00
+seed 9 task 17 Complementary      p= 50 op=0.45 memT=0.93 memT_ms=1.00 memN=0.56 knn10=0.78
+seed 9 task 31 Null               p= 50 
+seed 9 task 19 Proxy              p= 50 op=0.29 memT=1.00 memT_ms=1.00 memN=0.29 knn10=1.00
+seed 9 task 21 XOR                p= 50 op=0.34 memT=0.97 memT_ms=1.00 memN=0.46 knn10=1.00
+seed 9 task 28 Parity             p= 50 op=0.23 memT=0.40 memT_ms=0.30 memN=0.45 knn10=0.50
+seed 9 task 32 Null               p= 50 
+seed 5 task 23 Dense multi-factor p= 48 op=0.55 memT=1.00 memT_ms=1.00 memN=0.54 knn10=0.84
+seed 6 task 23 Dense multi-factor p= 48 op=0.52 memT=0.71 memT_ms=0.95 memN=0.49 knn10=0.73
+seed 7 task 23 Dense multi-factor p= 48 op=0.62 memT=0.82 memT_ms=0.96 memN=0.66 knn10=0.70
+seed 5 task 14 Correlated blocks  p= 40 op=0.45 memT=0.94 memT_ms=0.90 memN=0.44 knn10=0.76
+seed 6 task 14 Correlated blocks  p= 40 op=0.51 memT=0.82 memT_ms=0.94 memN=0.61 knn10=0.94
+seed 8 task 23 Dense multi-factor p= 48 op=0.50 memT=0.99 memT_ms=1.00 memN=0.56 knn10=0.92
+seed 7 task 14 Correlated blocks  p= 40 op=0.60 memT=0.83 memT_ms=1.00 memN=0.66 knn10=0.99
+seed 5 task 15 Correlated blocks  p= 40 op=0.74 memT=0.98 memT_ms=1.00 memN=0.74 knn10=0.90
+seed 9 task 23 Dense multi-factor p= 48 op=0.47 memT=0.97 memT_ms=1.00 memN=0.54 knn10=0.84
+seed 8 task 14 Correlated blocks  p= 40 op=0.44 memT=0.70 memT_ms=0.74 memN=0.49 knn10=0.51
+seed 6 task 15 Correlated blocks  p= 40 op=0.40 memT=0.85 memT_ms=0.93 memN=0.42 knn10=0.81
+seed 9 task 14 Correlated blocks  p= 40 op=0.19 memT=0.90 memT_ms=0.82 memN=0.37 knn10=0.67
+seed 7 task 15 Correlated blocks  p= 40 op=0.57 memT=0.93 memT_ms=0.99 memN=0.56 knn10=0.99
+seed 8 task 15 Correlated blocks  p= 40 op=0.42 memT=0.73 memT_ms=0.88 memN=0.42 knn10=0.85
+seed 5 task 12 Block signal       p= 30 op=0.40 memT=1.00 memT_ms=1.00 memN=0.36 knn10=0.99
+seed 9 task 15 Correlated blocks  p= 40 op=0.54 memT=0.99 memT_ms=0.99 memN=0.35 knn10=0.96
+seed 6 task 12 Block signal       p= 30 op=0.49 memT=1.00 memT_ms=1.00 memN=0.43 knn10=0.99
+seed 7 task 12 Block signal       p= 30 op=0.81 memT=1.00 memT_ms=1.00 memN=0.80 knn10=1.00
+seed 8 task 12 Block signal       p= 30 op=0.43 memT=1.00 memT_ms=1.00 memN=0.49 knn10=0.97
+seed 5 task  5 Many-class         p= 24 op=0.56 memT=1.00 memT_ms=1.00 memN=0.53 knn10=1.00
+seed 9 task 12 Block signal       p= 30 op=0.52 memT=1.00 memT_ms=1.00 memN=0.38 knn10=1.00
+seed 6 task  5 Many-class         p= 24 op=0.35 memT=1.00 memT_ms=1.00 memN=0.39 knn10=1.00
+seed 7 task  5 Many-class         p= 24 op=0.55 memT=1.00 memT_ms=1.00 memN=0.57 knn10=1.00
+seed 8 task  5 Many-class         p= 24 op=0.65 memT=1.00 memT_ms=1.00 memN=0.59 knn10=1.00
+seed 5 task  3 Three-class        p= 20 op=0.79 memT=1.00 memT_ms=1.00 memN=0.77 knn10=1.00
+seed 9 task  5 Many-class         p= 24 op=0.47 memT=1.00 memT_ms=1.00 memN=0.36 knn10=1.00
+seed 5 task  7 Heteroscale        p= 20 op=0.52 memT=1.00 memT_ms=1.00 memN=0.52 knn10=1.00
+seed 6 task  7 Heteroscale        p= 20 op=0.81 memT=0.93 memT_ms=1.00 memN=0.71 knn10=1.00
+seed 6 task  3 Three-class        p= 20 op=0.23 memT=0.81 memT_ms=1.00 memN=0.52 knn10=1.00
+seed 7 task  3 Three-class        p= 20 op=0.91 memT=1.00 memT_ms=1.00 memN=0.87 knn10=1.00
+seed 7 task  7 Heteroscale        p= 20 op=0.27 memT=1.00 memT_ms=1.00 memN=0.45 knn10=1.00
+seed 8 task  7 Heteroscale        p= 20 op=0.35 memT=0.97 memT_ms=0.93 memN=0.59 knn10=0.93
+seed 8 task  3 Three-class        p= 20 op=0.71 memT=0.80 memT_ms=1.00 memN=0.80 knn10=1.00
+seed 9 task  3 Three-class        p= 20 op=0.79 memT=0.80 memT_ms=1.00 memN=0.76 knn10=0.97
+seed 9 task  7 Heteroscale        p= 20 op=0.47 memT=1.00 memT_ms=1.00 memN=0.65 knn10=1.00
+seed 5 task  0 Linear             p= 10 op=0.92 memT=1.00 memT_ms=1.00 memN=0.92 knn10=1.00
+seed 5 task  9 Redundant          p= 10 op=0.38 memT=1.00 memT_ms=1.00 memN=0.33 knn10=1.00
+seed 5 task 16 Complementary      p= 10 op=0.00 memT=1.00 memT_ms=1.00 memN=0.00 knn10=1.00
+seed 5 task 29 Null               p= 10 
+seed 5 task 18 Proxy              p= 10 op=0.00 memT=1.00 memT_ms=0.78 memN=0.00 knn10=0.78
+seed 5 task 20 XOR                p= 10 op=0.75 memT=0.00 memT_ms=1.00 memN=0.88 knn10=1.00
+seed 5 task 27 Parity             p= 10 op=0.62 memT=0.19 memT_ms=0.62 memN=0.76 knn10=0.81
+seed 5 task 30 Null               p= 10 
+seed 6 task  0 Linear             p= 10 op=0.60 memT=0.60 memT_ms=1.00 memN=0.32 knn10=1.00
+seed 6 task  9 Redundant          p= 10 op=0.08 memT=0.62 memT_ms=0.58 memN=0.12 knn10=1.00
+seed 6 task 16 Complementary      p= 10 op=0.56 memT=1.00 memT_ms=1.00 memN=0.56 knn10=1.00
+seed 6 task 29 Null               p= 10 
+seed 6 task 18 Proxy              p= 10 op=0.00 memT=1.00 memT_ms=1.00 memN=0.00 knn10=1.00
+seed 6 task 20 XOR                p= 10 op=0.44 memT=1.00 memT_ms=1.00 memN=0.44 knn10=1.00
+seed 6 task 27 Parity             p= 10 op=0.43 memT=0.95 memT_ms=0.48 memN=0.48 knn10=1.00
+seed 6 task 30 Null               p= 10 
+seed 7 task  0 Linear             p= 10 op=0.28 memT=1.00 memT_ms=1.00 memN=0.44 knn10=1.00
+seed 7 task  9 Redundant          p= 10 op=0.00 memT=0.67 memT_ms=0.67 memN=0.00 knn10=1.00
+seed 7 task 16 Complementary      p= 10 op=0.50 memT=1.00 memT_ms=1.00 memN=0.56 knn10=1.00
+seed 7 task 29 Null               p= 10 
+seed 7 task 18 Proxy              p= 10 op=0.00 memT=0.56 memT_ms=0.56 memN=0.00 knn10=0.44
+seed 7 task 20 XOR                p= 10 op=0.62 memT=1.00 memT_ms=1.00 memN=0.56 knn10=1.00
+seed 7 task 27 Parity             p= 10 op=0.62 memT=0.67 memT_ms=0.81 memN=0.62 knn10=1.00
+seed 7 task 30 Null               p= 10 
+seed 8 task  0 Linear             p= 10 op=0.36 memT=0.80 memT_ms=1.00 memN=0.36 knn10=1.00
+seed 8 task  9 Redundant          p= 10 op=0.00 memT=0.83 memT_ms=0.79 memN=0.00 knn10=1.00
+seed 8 task 16 Complementary      p= 10 op=0.62 memT=1.00 memT_ms=1.00 memN=0.50 knn10=1.00
+seed 8 task 29 Null               p= 10 
+seed 8 task 18 Proxy              p= 10 op=0.00 memT=1.00 memT_ms=1.00 memN=0.00 knn10=1.00
+seed 8 task 20 XOR                p= 10 op=0.19 memT=1.00 memT_ms=1.00 memN=0.44 knn10=1.00
+seed 8 task 27 Parity             p= 10 op=0.90 memT=0.90 memT_ms=0.81 memN=0.71 knn10=1.00
+seed 8 task 30 Null               p= 10 
+seed 9 task  0 Linear             p= 10 op=0.60 memT=0.96 memT_ms=0.96 memN=0.64 knn10=1.00
+seed 9 task  9 Redundant          p= 10 op=0.04 memT=0.96 memT_ms=1.00 memN=0.12 knn10=1.00
+seed 9 task 16 Complementary      p= 10 op=0.25 memT=1.00 memT_ms=1.00 memN=0.06 knn10=1.00
+seed 9 task 29 Null               p= 10 
+seed 9 task 18 Proxy              p= 10 op=0.22 memT=1.00 memT_ms=1.00 memN=0.22 knn10=1.00
+seed 9 task 20 XOR                p= 10 op=0.69 memT=1.00 memT_ms=1.00 memN=0.81 knn10=1.00
+seed 9 task 27 Parity             p= 10 op=0.81 memT=0.05 memT_ms=0.90 memN=0.90 knn10=1.00
+seed 9 task 30 Null               p= 10 
+done

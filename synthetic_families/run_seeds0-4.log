@@ -1,0 +1,176 @@
+﻿seed 0 task  0 Linear             p= 10 K=  5 resolved=0.40 casper    0.5s
+seed 0 task  3 Three-class        p= 20 K= 11 resolved=0.65 casper    0.6s
+seed 0 task  1 Linear             p= 50 K= 26 resolved=0.64 casper    1.6s
+seed 0 task  5 Many-class         p= 24 K=  8 resolved=0.42 casper    0.6s
+seed 0 task  7 Heteroscale        p= 20 K= 11 resolved=0.70 casper    1.0s
+seed 0 task  4 Three-class        p=100 K= 48 resolved=0.60 casper    3.6s
+seed 0 task  6 Many-class         p= 60 K= 32 resolved=0.58 casper    3.5s
+seed 0 task  9 Redundant          p= 10 K=  6 resolved=0.80 casper    0.5s
+seed 0 task 10 Redundant          p= 50 K= 29 resolved=0.40 casper    2.0s
+seed 0 task 12 Block signal       p= 30 K= 15 resolved=0.43 casper    1.4s
+seed 0 task  8 Heteroscale        p=100 K= 37 resolved=0.45 casper    5.7s
+seed 0 task  2 Linear             p=200 K=123 resolved=0.67 casper    6.7s
+seed 0 task 14 Correlated blocks  p= 40 K= 25 resolved=0.60 casper    0.7s
+seed 0 task 16 Complementary      p= 10 K=  3 resolved=0.30 casper    0.4s
+seed 0 task 13 Block signal       p=100 K= 52 resolved=0.49 casper    6.3s
+seed 0 task 18 Proxy              p= 10 K=  7 resolved=0.80 casper    0.5s
+seed 0 task 15 Correlated blocks  p= 40 K= 20 resolved=0.45 casper    1.4s
+seed 0 task 17 Complementary      p= 50 K= 25 resolved=0.42 casper    2.2s
+seed 0 task 20 XOR                p= 10 K=  5 resolved=0.60 casper    0.4s
+seed 0 task 21 XOR                p= 50 K= 11 resolved=0.38 casper    1.9s
+seed 0 task 19 Proxy              p= 50 K= 17 resolved=0.36 casper    3.0s
+seed 0 task 11 Redundant          p=200 K=132 resolved=0.69 casper    7.5s
+seed 0 task 23 Dense multi-factor p= 48 K= 27 resolved=0.56 casper    2.1s
+seed 0 task 25 Many-weak          p=100 K= 44 resolved=0.45 casper    2.4s
+seed 0 task 27 Parity             p= 10 K=  6 resolved=0.50 casper    0.5s
+seed 0 task 26 Sonar-like         p= 60 K= 26 resolved=0.43 casper    1.4s
+seed 0 task 29 Null               p= 10 K=  4 resolved=0.30 casper    0.2s
+seed 0 task 30 Null               p= 10 K=  6 resolved=0.70 casper    0.5s
+seed 0 task 28 Parity             p= 50 K= 28 resolved=0.48 casper    1.9s
+seed 0 task 31 Null               p= 50 K= 25 resolved=0.52 casper    1.3s
+seed 0 task 24 Dense multi-factor p= 96 K= 55 resolved=0.64 casper    4.1s
+seed 0 task 32 Null               p= 50 K= 19 resolved=0.28 casper    2.6s
+seed 1 task  0 Linear             p= 10 K=  5 resolved=0.50 casper    0.5s
+seed 0 task 22 XOR                p=200 K=113 resolved=0.49 casper    8.0s
+seed 0 task 33 Null               p=200 K=104 resolved=0.54 casper    4.0s
+seed 1 task  1 Linear             p= 50 K= 28 resolved=0.54 casper    2.2s
+seed 1 task  3 Three-class        p= 20 K= 10 resolved=0.55 casper    1.3s
+seed 1 task  5 Many-class         p= 24 K= 12 resolved=0.50 casper    1.2s
+seed 1 task  6 Many-class         p= 60 K= 28 resolved=0.35 casper    2.5s
+seed 1 task  4 Three-class        p=100 K= 56 resolved=0.50 casper    3.9s
+seed 1 task  7 Heteroscale        p= 20 K= 12 resolved=0.55 casper    1.3s
+seed 1 task  9 Redundant          p= 10 K=  6 resolved=0.70 casper    0.8s
+seed 0 task 34 Null               p=200 K=114 resolved=0.59 casper   11.2s
+seed 1 task 10 Redundant          p= 50 K= 29 resolved=0.44 casper    2.1s
+seed 1 task  2 Linear             p=200 K=121 resolved=0.59 casper    7.4s
+seed 1 task  8 Heteroscale        p=100 K= 45 resolved=0.39 casper    5.1s
+seed 1 task 12 Block signal       p= 30 K= 10 resolved=0.33 casper    1.6s
+seed 1 task 14 Correlated blocks  p= 40 K= 27 resolved=0.50 casper    0.9s
+seed 1 task 16 Complementary      p= 10 K=  5 resolved=0.60 casper    0.5s
+seed 1 task 13 Block signal       p=100 K= 65 resolved=0.57 casper    3.7s
+seed 1 task 18 Proxy              p= 10 K=  6 resolved=0.80 casper    0.5s
+seed 1 task 15 Correlated blocks  p= 40 K= 20 resolved=0.45 casper    1.5s
+seed 1 task 17 Complementary      p= 50 K= 24 resolved=0.58 casper    2.9s
+seed 1 task 20 XOR                p= 10 K=  6 resolved=0.60 casper    0.4s
+seed 1 task 19 Proxy              p= 50 K= 30 resolved=0.62 casper    2.0s
+seed 1 task 21 XOR                p= 50 K= 24 resolved=0.44 casper    2.1s
+seed 1 task 11 Redundant          p=200 K=116 resolved=0.61 casper    9.1s
+seed 1 task 23 Dense multi-factor p= 48 K= 27 resolved=0.46 casper    2.5s
+seed 1 task 25 Many-weak          p=100 K= 51 resolved=0.45 casper    2.5s
+seed 1 task 26 Sonar-like         p= 60 K= 33 resolved=0.50 casper    1.2s
+seed 1 task 27 Parity             p= 10 K=  5 resolved=0.50 casper    0.5s
+seed 1 task 29 Null               p= 10 K=  6 resolved=0.50 casper    0.2s
+seed 1 task 30 Null               p= 10 K=  6 resolved=0.70 casper    0.4s
+seed 1 task 24 Dense multi-factor p= 96 K= 48 resolved=0.43 casper    4.0s
+seed 1 task 28 Parity             p= 50 K= 20 resolved=0.52 casper    2.0s
+seed 1 task 31 Null               p= 50 K= 26 resolved=0.54 casper    0.9s
+seed 1 task 32 Null               p= 50 K= 25 resolved=0.52 casper    2.0s
+seed 1 task 22 XOR                p=200 K= 91 resolved=0.58 casper    9.3s
+seed 2 task  0 Linear             p= 10 K=  6 resolved=0.60 casper    0.4s
+seed 1 task 33 Null               p=200 K=101 resolved=0.52 casper    4.1s
+seed 2 task  3 Three-class        p= 20 K= 11 resolved=0.75 casper    1.3s
+seed 2 task  1 Linear             p= 50 K= 27 resolved=0.58 casper    2.6s
+seed 2 task  5 Many-class         p= 24 K= 11 resolved=0.54 casper    1.7s
+seed 2 task  4 Three-class        p=100 K= 55 resolved=0.63 casper    6.1s
+seed 2 task  6 Many-class         p= 60 K= 38 resolved=0.62 casper    3.1s
+seed 2 task  7 Heteroscale        p= 20 K=  7 resolved=0.45 casper    1.4s
+seed 1 task 34 Null               p=200 K=116 resolved=0.65 casper   11.1s
+seed 2 task  9 Redundant          p= 10 K=  4 resolved=0.60 casper    0.6s
+seed 2 task 10 Redundant          p= 50 K= 26 resolved=0.42 casper    2.2s
+seed 2 task  2 Linear             p=200 K= 92 resolved=0.55 casper   11.8s
+seed 2 task  8 Heteroscale        p=100 K= 58 resolved=0.53 casper    4.3s
+seed 2 task 12 Block signal       p= 30 K= 16 resolved=0.60 casper    2.1s
+seed 2 task 14 Correlated blocks  p= 40 K= 25 resolved=0.38 casper    0.7s
+seed 2 task 16 Complementary      p= 10 K=  4 resolved=0.40 casper    0.4s
+seed 2 task 13 Block signal       p=100 K= 53 resolved=0.51 casper    5.7s
+seed 2 task 17 Complementary      p= 50 K= 27 resolved=0.46 casper    2.1s
+seed 2 task 15 Correlated blocks  p= 40 K= 21 resolved=0.55 casper    1.9s
+seed 2 task 18 Proxy              p= 10 K=  5 resolved=0.60 casper    0.6s
+seed 2 task 20 XOR                p= 10 K=  4 resolved=0.30 casper    1.2s
+seed 2 task 11 Redundant          p=200 K=116 resolved=0.58 casper    8.4s
+seed 2 task 21 XOR                p= 50 K= 28 resolved=0.44 casper    4.8s
+seed 2 task 19 Proxy              p= 50 K= 30 resolved=0.60 casper    5.3s
+seed 2 task 25 Many-weak          p=100 K= 49 resolved=0.50 casper    5.4s
+seed 2 task 23 Dense multi-factor p= 48 K= 25 resolved=0.40 casper    2.9s
+seed 2 task 27 Parity             p= 10 K=  5 resolved=0.70 casper    0.6s
+seed 2 task 26 Sonar-like         p= 60 K= 26 resolved=0.45 casper    1.6s
+seed 2 task 29 Null               p= 10 K=  3 resolved=0.40 casper    0.2s
+seed 2 task 24 Dense multi-factor p= 96 K= 51 resolved=0.55 casper    6.4s
+seed 2 task 30 Null               p= 10 K=  7 resolved=0.70 casper    0.7s
+seed 2 task 28 Parity             p= 50 K= 26 resolved=0.44 casper    2.2s
+seed 2 task 31 Null               p= 50 K= 21 resolved=0.40 casper    1.0s
+seed 2 task 32 Null               p= 50 K= 27 resolved=0.56 casper    2.8s
+seed 2 task 22 XOR                p=200 K=119 resolved=0.54 casper   15.8s
+seed 3 task  0 Linear             p= 10 K=  3 resolved=0.40 casper    0.5s
+seed 2 task 33 Null               p=200 K=122 resolved=0.44 casper    4.3s
+seed 3 task  1 Linear             p= 50 K= 30 resolved=0.56 casper    2.0s
+seed 3 task  3 Three-class        p= 20 K= 10 resolved=0.45 casper    1.4s
+seed 3 task  5 Many-class         p= 24 K= 13 resolved=0.54 casper    1.4s
+seed 3 task  4 Three-class        p=100 K= 64 resolved=0.62 casper    5.5s
+seed 3 task  6 Many-class         p= 60 K= 29 resolved=0.35 casper    4.8s
+seed 2 task 34 Null               p=200 K=114 resolved=0.57 casper    9.9s
+seed 3 task  7 Heteroscale        p= 20 K= 11 resolved=0.40 casper    1.1s
+seed 3 task  9 Redundant          p= 10 K=  7 resolved=0.60 casper    0.6s
+seed 3 task 10 Redundant          p= 50 K= 30 resolved=0.66 casper    2.9s
+seed 3 task  2 Linear             p=200 K=116 resolved=0.66 casper    9.3s
+seed 3 task  8 Heteroscale        p=100 K= 61 resolved=0.58 casper    5.5s
+seed 3 task 12 Block signal       p= 30 K= 11 resolved=0.27 casper    1.2s
+seed 3 task 14 Correlated blocks  p= 40 K= 16 resolved=0.33 casper    0.9s
+seed 3 task 16 Complementary      p= 10 K=  3 resolved=0.40 casper    0.5s
+seed 3 task 13 Block signal       p=100 K= 60 resolved=0.59 casper    5.7s
+seed 3 task 15 Correlated blocks  p= 40 K= 21 resolved=0.53 casper    1.7s
+seed 3 task 18 Proxy              p= 10 K=  7 resolved=0.70 casper    0.5s
+seed 3 task 20 XOR                p= 10 K=  6 resolved=0.60 casper    0.5s
+seed 3 task 17 Complementary      p= 50 K= 26 resolved=0.42 casper    2.0s
+seed 3 task 19 Proxy              p= 50 K= 32 resolved=0.60 casper    3.0s
+seed 3 task 21 XOR                p= 50 K= 31 resolved=0.48 casper    2.1s
+seed 3 task 11 Redundant          p=200 K=119 resolved=0.61 casper    8.6s
+seed 3 task 23 Dense multi-factor p= 48 K= 28 resolved=0.52 casper    2.3s
+seed 3 task 25 Many-weak          p=100 K= 56 resolved=0.60 casper    2.9s
+seed 3 task 27 Parity             p= 10 K=  6 resolved=0.60 casper    0.4s
+seed 3 task 26 Sonar-like         p= 60 K= 29 resolved=0.58 casper    1.2s
+seed 3 task 29 Null               p= 10 K=  6 resolved=0.40 casper    0.2s
+seed 3 task 30 Null               p= 10 K=  4 resolved=0.40 casper    0.6s
+seed 3 task 24 Dense multi-factor p= 96 K= 54 resolved=0.58 casper    6.6s
+seed 3 task 28 Parity             p= 50 K= 25 resolved=0.42 casper    2.2s
+seed 3 task 31 Null               p= 50 K= 29 resolved=0.50 casper    1.0s
+seed 3 task 32 Null               p= 50 K= 24 resolved=0.46 casper    2.0s
+seed 4 task  0 Linear             p= 10 K=  5 resolved=0.50 casper    0.5s
+seed 3 task 22 XOR                p=200 K=114 resolved=0.55 casper    8.3s
+seed 3 task 33 Null               p=200 K=120 resolved=0.62 casper    3.8s
+seed 4 task  3 Three-class        p= 20 K= 10 resolved=0.50 casper    1.3s
+seed 4 task  1 Linear             p= 50 K= 29 resolved=0.46 casper    2.2s
+seed 4 task  5 Many-class         p= 24 K=  9 resolved=0.42 casper    0.9s
+seed 4 task  4 Three-class        p=100 K= 58 resolved=0.56 casper    4.3s
+seed 4 task  6 Many-class         p= 60 K= 20 resolved=0.32 casper    4.2s
+seed 4 task  7 Heteroscale        p= 20 K= 10 resolved=0.30 casper    0.9s
+seed 4 task  9 Redundant          p= 10 K=  7 resolved=0.70 casper    0.5s
+seed 3 task 34 Null               p=200 K=123 resolved=0.56 casper   14.0s
+seed 4 task 10 Redundant          p= 50 K= 25 resolved=0.48 casper    3.5s
+seed 4 task  2 Linear             p=200 K=121 resolved=0.58 casper    8.4s
+seed 4 task  8 Heteroscale        p=100 K= 61 resolved=0.51 casper    4.2s
+seed 4 task 12 Block signal       p= 30 K= 14 resolved=0.37 casper    2.0s
+seed 4 task 14 Correlated blocks  p= 40 K= 19 resolved=0.38 casper    1.2s
+seed 4 task 16 Complementary      p= 10 K=  5 resolved=0.40 casper    0.6s
+seed 4 task 13 Block signal       p=100 K= 43 resolved=0.45 casper    4.3s
+seed 4 task 18 Proxy              p= 10 K=  6 resolved=1.00 casper    0.6s
+seed 4 task 15 Correlated blocks  p= 40 K= 16 resolved=0.38 casper    2.4s
+seed 4 task 17 Complementary      p= 50 K= 19 resolved=0.40 casper    3.1s
+seed 4 task 20 XOR                p= 10 K=  5 resolved=0.50 casper    0.6s
+seed 4 task 19 Proxy              p= 50 K= 34 resolved=0.64 casper    3.1s
+seed 4 task 21 XOR                p= 50 K= 29 resolved=0.66 casper    3.3s
+seed 4 task 11 Redundant          p=200 K=131 resolved=0.68 casper    8.3s
+seed 4 task 25 Many-weak          p=100 K= 54 resolved=0.57 casper    3.2s
+seed 4 task 23 Dense multi-factor p= 48 K= 29 resolved=0.54 casper    3.8s
+seed 4 task 27 Parity             p= 10 K=  4 resolved=0.30 casper    0.6s
+seed 4 task 26 Sonar-like         p= 60 K= 34 resolved=0.68 casper    1.6s
+seed 4 task 29 Null               p= 10 K=  4 resolved=0.30 casper    0.3s
+seed 4 task 30 Null               p= 10 K=  6 resolved=0.40 casper    0.6s
+seed 4 task 24 Dense multi-factor p= 96 K= 49 resolved=0.51 casper    4.8s
+seed 4 task 28 Parity             p= 50 K= 22 resolved=0.44 casper    2.7s
+seed 4 task 31 Null               p= 50 K= 26 resolved=0.38 casper    1.1s
+seed 4 task 32 Null               p= 50 K= 21 resolved=0.42 casper    4.0s
+seed 4 task 22 XOR                p=200 K=108 resolved=0.55 casper   14.6s
+seed 4 task 33 Null               p=200 K=122 resolved=0.53 casper    5.8s
+seed 4 task 34 Null               p=200 K=109 resolved=0.48 casper   11.5s
+wrote 1925 rows
